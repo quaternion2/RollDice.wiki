@@ -8,4 +8,3 @@ Math operators: * / + -
 Group using round parenthesis ()
 Dice operator: **d** which is used as _x_**d**_y_ where _x_ is the number of die roles and _y_ is the number of faces.
 **List operators**: **h** and **l** these operators are used to to keep a certain number of high or low values. Example: 2d20l1 will return the single lowest value. 2d20h1 will keep the highest value. 3d20l2 will keep the lowest two values. The list operators can only be used after a dice operator; _3d6_ for instance. This is because the dice operator returns a list, the list operators act on this list while the basic math operators such as *,/,+,- can only operate on a single value so the list is summed before these operators are applied.   
-
