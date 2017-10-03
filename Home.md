@@ -22,4 +22,4 @@ Dice operator: **d** which is used as _x_**d**_y_ where _x_ is the number of die
 12
   
 
-**Note**: This program is designed to provide a useful command line dice roller. However it is also designed to be easily reused in applications where creature stats may be maintained in a database. Given typical OO design this should be norm in any case.
+**Note**: This program is designed to provide a useful command line dice roller. However it is also designed to be easily reused in applications where creature stats may be maintained in a database. Given typical OO design this should be the norm in any case.
